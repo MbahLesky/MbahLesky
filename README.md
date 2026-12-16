@@ -8,6 +8,8 @@
 
 <br/><br/>
 
+<a href="https://www.iamlespa.com"><img src="https://img.shields.io/badge/Website-iamlespa.com-2fa86a?style=flat-square&logo=googlechrome&logoColor=white" alt="Website: iamlespa.com" /></a>
+<a href="https://ai.iamlespa.com"><img src="https://img.shields.io/badge/Ask%20Lexa-my%20AI%20assistant-0d6d2b?style=flat-square&logo=googlegemini&logoColor=white" alt="Ask Lexa, my AI assistant" /></a>
 <a href="mailto:mbahlesky4@gmail.com"><img src="https://img.shields.io/badge/Email-mbahlesky4%40gmail.com-blue?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 <img src="https://img.shields.io/badge/Status-Available%20for%20Projects%20%26%20Contracts-059669?style=flat-square" alt="Status" />
 <img src="https://img.shields.io/badge/Timezone-UTC%2B1-0284C7?style=flat-square" alt="Timezone" />
@@ -39,7 +41,9 @@ I'm a **Devsigner**: a designer and developer who owns the whole product lifecyc
 
 ## 🤝 Let's Work Together
 
-Open to freelance projects, contracts and full-time roles. The fastest way to reach me is by [email](mailto:mbahlesky4@gmail.com).
+Open to freelance projects, contracts and full-time roles. See my work at [iamlespa.com](https://www.iamlespa.com), or reach me by [email](mailto:mbahlesky4@gmail.com).
+
+🤖 **Questions or quotes?** [Ask Lexa, my AI assistant](https://ai.iamlespa.com). It knows my services, prices and process, and can pass your project straight to me.
 
 <div align="center">
   <em>"Treat design as the visual codebase, and code as the realized design."</em>
